@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Gestion des utilisateurs </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1> Gestion des utilisateurs</h1>
+
+        <div class="formulaire">
+        <input type="text" id="nom" placeholder="Nom">
+        <input type="email" id="email" placeholder="Email">
+        <input type="date" id="dateNaissance">
+        
+        <select id="role">
+            <option value="Membre">Membre</option>
+            <option value="Admin">Admin</option>
+            <option value="Invite">Invité</option>
+        </select>
+
+    <button id="btnCreer">Créer l'utilisateur</button>
+    <div id="resultat" class="resultat"></div>
+</div>
+
+    
+</body>
+</html>
